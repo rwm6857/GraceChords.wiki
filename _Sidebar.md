@@ -1,14 +1,18 @@
 - [[Home]]
-- **Usage**
-  - [[Getting Started]]
+
+- **User Guide**
+  - [[Home-Search-and-Filters]]
   - [[SongView]]
+  - [[Slides-(PPTX)]]
   - [[Setlists]]
-  - [[Songbook Builder]]
-  - [[Slides (PPTX)]]
-- **Dev Docs**
-  - [[Project Structure]]
-  - [[ChordPro Guide]]
-  - [[PDF and Printing]]
-  - [[Index Building]]
+  - [[Songbook-Builder]]
+  - [[ChordPro-Guide]]
+  - [[PDF-and-Printing]]
+  - [[Admin-Tool]]
   - [[Troubleshooting]]
+
+- **Developer Guide**
+  - [[Getting-Started]]
+  - [[Project-Structure]]
+  - [[Index-Building]]
   - [[Contributing]]

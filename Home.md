@@ -1,23 +1,22 @@
-# GraceChords
+GraceChords keeps a ChordPro song catalog with fast search, transposable views, and export tools.
 
-A digital chord sheet manager for church worship — transposition, setlists, and printable PDFs — hosted at **gracechords.com**.
+## At a glance
+- Live site: [gracechords.com](https://gracechords.com)
+- Repository: [github.com/GraceChords/GraceChords](https://github.com/GraceChords/GraceChords)
+- ChordPro songs stored under `public/songs`
+- Setlist and songbook builders output PDF/PPTX bundles
 
-**Quick links**
-- [[Getting Started]]
-- [[Project Structure]]
-- [[ChordPro Guide]]
-- [[PDF and Printing]]
-- [[Slides (PPTX)]]
+## Quick links
+- [[Getting-Started]]
+- [[Project-Structure]]
+- [[Home-Search-and-Filters]]
 - [[SongView]]
+- [[Slides-(PPTX)]]
 - [[Setlists]]
-- [[Songbook Builder]]
-- [[Admin Tool]]
-- [[Index Building]]
+- [[Songbook-Builder]]
+- [[ChordPro-Guide]]
+- [[PDF-and-Printing]]
+- [[Index-Building]]
+- [[Admin-Tool]]
 - [[Troubleshooting]]
 - [[Contributing]]
-
-**Highlights**
-- React + Vite SPA (HashRouter) deployed to GitHub Pages (`docs/`).
-- ChordPro songs in `public/songs`.
-- Single/bundle PDF export with “never split a section”.
-- Optional per-song PPTX and bundle PPTX for setlists.
