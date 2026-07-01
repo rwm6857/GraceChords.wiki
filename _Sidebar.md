@@ -1,37 +1,39 @@
 - [[Home]]
 
 - **User Guide**
-  - [[Home-Search-and-Filters]]
   - [[Song-Library]]
   - [[SongView]]
   - [[Worship-Mode]]
-  - [[Slides-(PPTX)]]
-  - [[Adding-and-Editing-Songs]]
   - [[Setlists]]
   - [[Songbook-Builder]]
   - [[Bundle]]
+  - [[Slides-(PPTX)]]
   - [[Daily-Word]]
-  - [[Resources]]
   - [[Resources-Library]]
   - [[ChordPro-Guide]]
-  - [[Importing-Lyrics]]
   - [[PDF-and-Printing]]
-  - [[Admin-Tool]]
-  - [[Admin-Resources]]
-  - [[Admin-Tips]]
   - [[Offline-Support]]
   - [[Troubleshooting]]
+
+- **Editing & Admin**
+  - [[Roles-and-Access]]
+  - [[Adding-and-Editing-Songs]]
+  - [[Admin-Resources]]
+  - [[Admin-Portal]]
 
 - **Developer Guide**
   - [[Getting-Started]]
   - [[Project-Structure]]
-  - [[Editor-Guide]]
   - [[Development-Commands]]
   - [[UI-Design-System]]
-  - [[Repository-Stats]]
-  - [[Build-and-Deploy]]
   - [[Index-Building]]
-  - [[File-Naming-and-Normalization]]
   - [[PDF-Engine-(MVP)]]
   - [[Contributing]]
+
+- **Infrastructure**
+  - [[Build-and-Deploy]]
+  - [[Cloudflare-Infrastructure]]
   - [[Release-Checklist]]
+
+- **Mobile**
+  - [[Mobile-App]]
